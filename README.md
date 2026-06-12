@@ -1,70 +1,176 @@
-# Getting Started with Create React App
+# Recipe Social Network
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Intern Information
 
-## Available Scripts
+- Intern ID: CITS3015
+- Full Name: jeevitha . v
+- Number of Weeks: 4 weeks
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## Project Name
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Recipe Social Network
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## Project Description
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Recipe Social Network is a full-stack web application that allows users to discover, create, and share recipes with others. Users can browse recipes, search for dishes, like recipes, add comments, and manage their profiles. The project demonstrates modern web development concepts using React.js, Node.js, Express.js, and responsive UI design.
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Project Scope
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+The main objective of this project is to provide a social platform for food enthusiasts where they can:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- Share recipes
+- Discover new dishes
+- Like and comment on recipes
+- Search recipes
+- Manage user profiles
+- Interact with other users
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Technologies Used
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Frontend
+- React.js
+- React Router DOM
+- Bootstrap
+- CSS
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Backend
+- Node.js
+- Express.js
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Database
+- MongoDB (or JSON Storage for Demo)
 
-## Learn More
+### Tools
+- VS Code
+- Git
+- GitHub
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Features
 
-### Code Splitting
+- User Registration
+- User Login
+- Home Page
+- Recipe Creation
+- Recipe Listing
+- Search Functionality
+- Like System
+- Comment System
+- User Profile Page
+- Responsive Design
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+## Project Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```text
+Recipe-Social-Network
+│
+├── client
+│   ├── src
+│   │   ├── components
+│   │   ├── pages
+│   │   ├── styles
+│   │   ├── App.js
+│   │   └── index.js
+│
+├── server
+│   ├── server.js
+│   ├── routes
+│   ├── models
+│   ├── middleware
+│   └── config
+│
+├── screenshots
+├── documentation
+└── README.md
+```
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## Installation
 
-### Advanced Configuration
+### Clone Repository
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```bash
+git clone YOUR_GITHUB_REPOSITORY_LINK
+```
 
-### Deployment
+### Frontend Setup
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```bash
+cd client
+npm install
+npm start
+```
 
-### `npm run build` fails to minify
+### Backend Setup
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```bash
+cd server
+npm install
+npm start
+```
+
+---
+
+## Output Screenshots
+
+The screenshots folder contains:
+
+- Home Page
+- Login Page
+- Register Page
+- Create Recipe Page
+- Profile Page
+- Search Feature
+- Like Feature
+- Comment Feature
+
+---
+
+## Future Enhancements
+
+- JWT Authentication
+- Recipe Image Upload
+- Real-Time Comments
+- User Following System
+- Cloud Database Integration
+- Admin Dashboard
+
+---
+
+## Learning Outcomes
+
+Through this project, the following concepts were learned:
+
+- React Components
+- Routing
+- State Management
+- Responsive UI Design
+- Node.js Backend Development
+- REST API Development
+- GitHub Project Management
+
+---
+
+## Conclusion
+
+The Recipe Social Network project successfully demonstrates full-stack web development concepts by providing a platform for users to create, explore, and interact with recipes through a modern and user-friendly interface.
+
+---
+
+
+
+**YOUR NAME**
+
+Internship Project Submission
